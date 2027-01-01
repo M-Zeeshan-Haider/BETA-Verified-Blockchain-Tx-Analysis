@@ -1,0 +1,796 @@
+address,name,kinds,categories
+0x001866ae5b3de6caa5a51543fd9fb64f524f5478,Binance 9,exchange,binance
+0x0031e147a79c45f24319dc02ca860cb6142fcba1,Nexo 3,exchange,nexo
+0x00799bbc833d5b168f0410312d2a8fd9e0e3079c,Binance 31,exchange,binance
+0x008932be50098089c6a075d35f4b5182ee549f8a,Hoo.com 6,exchange,hoo-com
+0x0093e5f2a850268c0ca3093c7ea53731296487eb,Hoo.com 5,exchange,hoo-com
+0x00bdb5699745f5b860228c8f939abf1b9ae374ed,Bitstamp 1,exchange,bitstamp
+0x00d5ec4cdf59374b2a47e842b799027356eac02b,Tornado.Cash: Team 2 Vesting,mixer,tornado-cash
+0x00ee047a66d5cff27587a61559138c26b62f7ceb,Nexo 1,exchange,loans;nexo
+0x0113a6b755fbad36b4249fd63002e2035e401143,HitBTC: Deposit Funder 3,exchange,hitbtc
+0x014f808b7d4b6f58be5fef88002d5028cd0ed14b,Lition: Token Bridge,bridge,bridge
+0x02412e9a81a98829716588f80458c8bf593cadc0,FTX: Deposit,exchange,ftx
+0x02466e547bfdab679fc49e96bbfc62b9747d997c,Coinbase 8,exchange,coinbase
+0x027beefcbad782faf69fad12dee97ed894c68549,QuadrigaCX 1,exchange,quadrigacx
+0x02fbb64517e1c6ed69a6faa3abf37db0482f1152,Across Protocol: WBTC Bridge Pool,bridge,across-protocol;bridge
+0x02fdc44bf226e49dceca4775afaef3360e9c4ee9,Coinsquare 1,exchange,coinsquare
+0x034f854b44d28e26386c1bc37ff9b20c6380b00d,Huobi 26,exchange,huobi
+0x03599a2429871e6be1b154fb9c24691f9d301865,Bithumb: Deposit Funder,exchange,bithumb
+0x03893a7c7463ae47d46bc7f091665f1893656003,"Tornado.Cash: 50,000 cDAI 2",ofac,ofac-sanctions-lists
+0x03bdf69b1322d623836afbd27679a1c0afa067e9,AscendEX 1,exchange,ascendex;derivatives
+0x04046027549f739edfd5b2a78efdbaf0f0bf4514,BlockFi 1,exchange,blockfi
+0x045e507925d2e05d114534d0810a1abd94aca8d6,Synthetix: L2 Bridge,bridge,bridge;layer-2;synthetix
+0x04645af26b54bd85dc02ac65054e87362a72cb22,Huobi: Old Address 8,exchange,huobi;old-contract
+0x0497b00a96a4663681ccfdbe66170783202960fa,Typhoon.Cash: Reward Pool 10 ETH,mixer,typhoon-cash
+0x0536806df512d6cdde913cf95c9886f65b1d3462,Poloniex: GNT,exchange,poloniex
+0x0548f59fee79f8832c299e01dca5c76f034f558e,Genesis Trading: OTC Desk 2,exchange,otc
+0x0577a79cfc63bbc0df38833ff4c4a3bf2095b404,Huobi 27,exchange,huobi
+0x059799f2261d37b829c2850cee67b5b975432271,Bitstamp 4,exchange,bitstamp
+0x05b70fb5477a93be33822bfb31fdaf2c171970df,Mayan: Swap Bridge,bridge,bridge;defi
+0x05f51aab068caa6ab7eeb672f88c180f67f17ec7,ABCC,exchange,abcc
+0x061f7937b7b2bc7596539959804f86538b6368dc,KuCoin: Deposit Funder,exchange,kucoin
+0x062448f804191128d71fc72e10a1d13bd7308e7e,Deribit 3,exchange,deribit;derivatives
+0x0681d8db095565fe8a346fa0277bffde9c0edbbf,Binance 4,exchange,binance
+0x06a0048079ec6571cd1b537418869cde6191d42d,Binance 29,exchange,binance
+0x070cb1270a4b2ba53c81cef89d0fd584ed4f430b,OMG Network V1: ERC-20 Vault,bridge,bridge;layer-2;omg-network
+0x07687e702b410fa43f4cb4af7fa097918ffd2730,"Tornado.Cash: 10,000 DAI 2",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x07ef60deca209ea0f3f3f08c1ad21a6db5ef9d33,Huobi: Deposit Funder 5,exchange,huobi
+0x0836222f2b2b24a3f36f98668ed8f0b38d1a872f,"Tornado.Cash: 1,000 USDT",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x08723392ed15743cc38513c4925f5e6be5c17243,,ofac,ofac-sanctions-lists
+0x09193888b3f38c82dedfda55259a82c0e7de875e,Tornado.Cash: Withdraw Verifier,mixer,tornado-cash
+0x09344477fdc71748216a7b8bbe7f2013b893def8,AscendEX: Deposit Funder,exchange,ascendex
+0x098b716b8aaf21512996dc57eb0615e2383e2f96,Ronin Bridge Exploiter,ofac,ofac-sanctions-lists
+0x09b1806df13062b5f653beda6998972cabcf7009,MaskEX 1,exchange,maskex
+0x0a73573cf2903d2d8305b1ecb9e9730186a312ae,Tidex 2,exchange,tidex
+0x0a869d79a7052c7f1b55a8ebabbea3420f0d1e13,Kraken 2,exchange,kraken
+0x0a98fb70939162725ae66e626fe4b52cff62c2e5,Huobi 36,exchange,huobi
+0x0ac2d6f5f5afc669d3ca38f830dad2b4f238ad3f,0x: Eth2Dai Bridge,bridge,0x-protocol;bridge
+0x0b73f67a49273fc4b9a65dbd25d7d0918e734e63,Bitfinex 12,exchange,bitfinex
+0x0b9857ae2d4a3dbe74ffe1d7df045bb7f96e4840,Arbitrum: Outbox 4,bridge,arbitrum;arbitrum-one;bridge;nitro
+0x0baba1ad5be3a5c0a66e7ac838a129bf948f1ea4,Loopring: Exchange v2,bridge,bridge;layer-2;loopring
+0x0bb9fc3ba7bcf6e5d6f6fc15123ff8d5f96cee00,Cobinhood: MultiSig,exchange,cobinhood;ico-wallets
+0x0c01089aedc45ab0f43467cceca6b4d3e4170bea,Korbit 1,exchange,korbit
+0x0c6c34cdd915845376fb5407e0895196c9dd4eec,Huobi 28,exchange,huobi
+0x0c78fd926a8fc9cfc682bdc6b411942d9c7edb7a,MaskEX 2,exchange,maskex
+0x0c92efa186074ba716d0e2156a6ffabd579f8035,Huobi: Old Address 11,exchange,huobi;old-contract
+0x0d0707963952f2fba59dd06f2b425ace40b492fe,Gate.io,exchange,derivatives;gate-io
+0x0d6b5a54f940bf3d52e438cab785981aaefdf40c,COSS.io 1,exchange,coss-io
+0x0dd1f24cf4ff96f197a795d02d0ba1eb53448bcc,Zeroswap: Polygon Bridge,bridge,bridge
+0x0ee4e2d09aec35bdf08083b649033ac0a41aa75e,QuadrigaCX 3,exchange,quadrigacx
+0x0fcff154753e337983613889b69dd85fe8a1a145,Coinsquare 2,exchange,coinsquare
+0x0feabb61f67e859811aafce83a5ab780f8c53c0a,MaskEX 3,exchange,maskex
+0x104b9b1c41c6764e88edf1207f498902d840fe2a,Zeroswap: BSC Bridge,bridge,bridge
+0x1062a747393198f70f71ec65a582423dba7e5ab3,Huobi 9,exchange,huobi
+0x10c6b61dbf44a083aec3780acf769c77be747e23,Multichain: Moonriver Bridge,bridge,bridge;multichain
+0x10e6593cdda8c58a1d0f14c5164b376352a55f2f,Optimism: DAI Bridge,bridge,bridge;layer-2;optimism
+0x1151314c646ce4e0efd76d1af4760ae66a9fe30f,Bitfinex 1,exchange,bitfinex;fiat-gateway;otc
+0x120a270bbc009644e35f0bb6ab13f95b8199c4ad,ShapeShift 1,exchange,shapeshift
+0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc,Tornado.Cash: 0.1 ETH,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x12ed69359919fc775bc2674860e8fe2d2b6a7b5d,RSK: Token Bridge,bridge,bridge
+0x1356c899d8c9467c7f71c195612f8a395abf2f0a,"Tornado.Cash: 50,000 cUSDC",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x137ad9c4777e1d36e4b605e745e8f37b2b62e9c5,Huobi 24,exchange,huobi
+0x13b432914a996b0a48695df9b2d701eda45ff264,Multichain: BNB Bridge,bridge,bridge;multichain
+0x141fef8cd8397a390afe94846c8bd6f4ab981c48,Binance 32,exchange,binance
+0x14797f5432f699cb4d4db04df599b74952d78d7b,Arbitrum: Outbox Entry,bridge,arbitrum;bridge;layer-2
+0x14aa1ad09664c33679ae5689d93085b8f7c84bd3,Coinsquare 3,exchange,coinsquare
+0x14c1c27b66299846dfc32860d7c2629b40a6eade,"Typhoon.Cash: Reward Pool 5,000,000 cUSDT",mixer,typhoon-cash
+0x1522900b6dafac587d499a862861c0869be6e428,Bitstamp 2,exchange,bitstamp
+0x1579b5f6582c7a04f5ffeec683c13008c4b0a520,Bitkub: Hot Wallet 4,exchange,hot-wallet
+0x15878e87c685f866edfaf454be6dc06fa517b35b,Bithumb 7,exchange,bithumb
+0x15c5312e24482547ff35899afedcaeb572ecb029,xs2.exchange,exchange,cold-wallet
+0x15ece0d7de25436bcfcf3d62a9085ddc7838aee9,Binance: Deposit Funder 3,exchange,binance
+0x167a9333bf582556f35bd4d16a7e80e191aa6476,Coinone,exchange,coinone
+0x1692e170361cefd1eb7240ec13d048fd9af6d667,KuCoin 5,exchange,kucoin
+0x169ad27a470d064dede56a2d3ff727986b15d52b,Tornado.Cash: 100 USDT,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x170af0a02339743687afd3dc8d48cffd1f660728,Huobi: Old Address 15,exchange,huobi;old-contract
+0x170c7c38419767816cc7ec519da67d1a4dc43826,Binance: Deposit 1,exchange,binance
+0x178169b423a011fff22b9e3f3abea13414ddd0f1,Tornado.Cash: 0.1 WBTC,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x179f48c78f57a3a78f0608cc9197b8972921d1d2,Tornado.Cash: Governance Vesting,mixer,tornado-cash
+0x186549a4ae594fc1f70ba4cffdac714b405be3f9,Bithumb 10,exchange,bithumb
+0x18916e1a2933cb349145a280473a5de8eb6630cb,Huobi: Deposit Funder 2,exchange,huobi
+0x19184ab45c40c2920b0e0e31413b9434abd243ed,Binance 39,exchange,binance
+0x19aa5fe80d33a56d56c78e82ea5e50e5d80b4dff,OFAC SDN: 0x19a...dff,ofac,blocked;ofac-sanctions-lists
+0x1a2a1c938ce3ec39b6d47113c7955baa9dd454f2,Axie Infinity: Ronin Bridge,bridge,axie-infinity;bridge
+0x1b1bac0e075a6680702bc239020e2c9657803aca,Typhoon.Cash: cUSDT Reserve,mixer,typhoon-cash
+0x1b29dd8ff0eb3240238bf97cafd6edea05d5ba82,Bitfinex 6,exchange,bitfinex
+0x1b93129f05cc2e840135aab154223c75097b69bf,Huobi: Old Address 2,exchange,huobi;old-contract
+0x1bd0029385f95ad2584cdfaf5c19f3f20651def6,Harmony: Token Bridge,bridge,bridge
+0x1bf68a9d1eaee7826b3593c20a0ca93293cb489a,Orbit Chain: Bridge,bridge,bridge
+0x1c479675ad559dc151f6ec7ed3fbf8cee79582b6,Arbitrum: Sequencer Inbox,bridge,arbitrum;arbitrum-one;bridge;layer-2;nitro
+0x1c4b70a3968436b9a0a9cf5205c787eb81bb558c,Gate.io 3,exchange,gate-io
+0x1c515eaa87568c850043a89c2d2c2e8187adb056,Huobi: Old Address 24,exchange,huobi;old-contract
+0x1d1bd550197c7c0787b9ad0aea9c1cca66ee0e90,Coinhako: Old Address 2,exchange,coinhako;old-contract
+0x1d1e10e8c66b67692f4c002c0cb334de5d485e41,Huobi: Old Address 1,exchange,huobi;old-contract
+0x1da5821544e25c636c1417ba96ade4cf6d2f9b5a,,ofac,ofac-sanctions-lists
+0x1e2fcfd26d36183f1a5d90f0e6296915b02bcb40,Coinone 2,exchange,coinone
+0x204b937feaec333e9e6d72d35f1d131f187ecea1,HEXOTC,exchange,otc
+0x209c4784ab1e8183cf58ca33cb740efbf3fc18ef,Poloniex 2,exchange,poloniex
+0x20a0bee429d6907e556205ef9d48ab6fe6a55531,Crypto.com: MultiSig 7,exchange,crypto-com
+0x2140ecdc45c89ca112523637824513bae72c8671,POA Network: AMB-ETH-POA,bridge,bridge;poa-network
+0x2140efd7ba31169c69dfff6cdc66c542f0211825,Bithumb 3,exchange,bithumb
+0x21a31ee1afc51d94c2efccaa2092ad1028285549,Binance 15,exchange,binance
+0x229b5c097f9b35009ca1321ad2034d4b3d5070f6,Huobi 18,exchange,huobi
+0x22aaa7720ddd5388a3c0a3333430953c68f1849b,"Tornado.Cash: 5,000 cDAI",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x22b1cbb8d98a01a3b71d034bb899775a76eb1cc2,Hop Protocol: MATIC Bridge,bridge,bridge;hop-protocol
+0x22e4f709fd5e7fe246fbf7e714ae89bdab7e2a5d,Crypto.com: MultiSig 3,exchange,crypto-com
+0x23122da8c581aa7e0d07a36ff1f16f799650232f,Arbitrum Nova: L1 Arb-Custom Gateway,bridge,arbitrum;arbitrum-nova;bridge;nitro
+0x234ee9e35f8e9749a002fc42970d570db716453b,Gate.io 4,exchange,gate-io
+0x236f9f97e0e62388479bf9e5ba4889e46b0273c3,OKX 2,exchange,okx
+0x23773e65ed146a459791799d01336db287f25334,"Tornado.Cash: 100,000 DAI",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x23ddd3e3692d1861ed57ede224608875809e127f,Near: Rainbow Bridge,bridge,bridge
+0x24c654f6b143dc5cae3c02fbb527ca63aa555dbc,OKX: Deposit Supplier,exchange,okx
+0x2522eb1976d9515cdd97c3003c1f2790fbf83b10,XWallet 1,exchange,hot-wallet;pundi-x
+0x256c8919ce1ab0e33974cf6aa9c71561ef3017b6,Across Protocol: USDC Bridge Pool,bridge,across-protocol;bridge
+0x25c6459e5c5b01694f6453e8961420ccd1edf3b1,Huobi: Old Address 7,exchange,huobi;old-contract
+0x25eaff5b179f209cf186b1cdcbfa463a69df4c45,Blockfolio,exchange,ftx
+0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0,Kraken 4,exchange,kraken
+0x2717c5e28cf931547b621a5dddb772ab6a35b701,"Tornado.Cash: 500,000 cDAI 2",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x274f3c32c90517975e29dfc209a23f315c1e5fc7,Hotbit,exchange,hotbit
+0x2784a755690453035f32ac5e28c52524d127afe2,Optics: ETH Helper,bridge,bridge
+0x2796317b0ff8538f253012862c06787adfb8ceb6,Synapse: Bridge,bridge,bridge;synapse
+0x2819c144d5946404c0516b6f817a960db37d4929,Remitano 2,exchange,remitano
+0x283751a21eafbfcd52297820d27c1f1963d9b5b4,StarkNet: StarkGate WBTC Bridge,bridge,bridge;starknet
+0x2864de013415b6c2c7a96333183b20f0f9cc7532,Korbit 2,exchange,korbit
+0x28c6c06298d514db089934071355e5743bf21d60,Binance 14,exchange,binance
+0x28ffe35688ffffd0659aee2e34778b0ae4e193ad,Huobi 33,exchange,huobi
+0x2910543af39aba0cd09dbb2d50200b3e800a63d2,Kraken,exchange,kraken
+0x294b9b133ca7bc8ed2cdd03ba661a4c6d3a834d9,Binance 41,exchange,binance
+0x2957ea6d4f06bc2badfb2958c65fc7d1be5461b1,LCX 3,exchange,lcx-ag;trading
+0x29728d0efd284d85187362faa2d4d76c2cfc2612,Kraken 9,exchange,kraken
+0x2a549b4af9ec39b03142da6dc32221fc390b5533,BlockFi 3,exchange,blockfi
+0x2b49ce21ad2004cfb3d0b51b2e8ec0406d632513,Bitbee,exchange,cold-wallet
+0x2b5634c42055806a59e9107ed44d43c426e58258,KuCoin,exchange,kucoin
+0x2bb97b6cf6ffe53576032c11711d59bd056830ee,Paribu 2,exchange,paribu
+0x2c8fbb630289363ac80705a1a61273f76fd5a161,OKX 4,exchange,okx
+0x2d6775c1673d4ce55e1f827a0d53e62c43d1f304,Nomad: Bridge,bridge,bridge
+0x2dccdb493827e15a5dc8f8b72147e6c4a5620857,Harmony: ERC20 Bridge,bridge,bridge
+0x2e581a5ae722207aa59acd3939771e7c7052dd3d,Binance 25,exchange,binance
+0x2eed6a08fb89a5cd111efa33f8dca46cfbeb370f,Deribit 6,exchange,deribit;derivatives
+0x2f389ce8bd8ff92de3402ffce4691d17fc4f6535,OFAC SDN: 0x2f3...535,ofac,blocked;ofac-sanctions-lists
+0x2f50508a8a3d323b91336fa3ea6ae50e55f32185,Tornado.Cash: Governance Vault,mixer,tornado-cash
+0x2f7e209e0f5f645c7612d7610193fe268f118b28,Binance 34,exchange,binance
+0x2fa2bc2ce6a4f92952921a4caa46b3727d24a1ec,Poloniex: BNT,exchange,poloniex
+0x2faf487a4414fe77e2327f0bf4ae2a264a776ad2,FTX Exchange,exchange,ftx
+0x2fc93484614a34f26f7970cbb94615ba109bb4bf,Tornado.Cash: Governance Staking,mixer,tornado-cash
+0x3014ca10b91cb3d0ad85fef7a3cb95bcac9c0f79,Fuse: Native Bridge,bridge,bridge
+0x3052cd6bf951449a984fe4b5a38b46aef9455c8e,Bithumb 2,exchange,bithumb
+0x30741289523c2e4d2a62c7d6722686d14e723851,Huobi 21,exchange,huobi
+0x308ed4b7b49797e1a98d3818bff6fe5385410370,OFAC SDN: 0x308...370,ofac,blocked;ofac-sanctions-lists
+0x30a2ebf10f34c6c4874b0bdd5740690fd2f3b70c,Bitfinex 7,exchange,bitfinex
+0x30b44c676a05f1264d1de9cc31db5f2a945186b6,Across Protocol: Bridge Admin,bridge,across-protocol;bridge
+0x30b71d015f60e2f959743038ce0aaec9b4c1ea44,Kryptono 3,exchange,kryptono
+0x30f938fed5de6e06a9a7cd2ac3517131c317b1e7,Giveth: Trace Bridge,bridge,bridge;donate;giveth-io
+0x31a2feb9b5d3b5f4e76c71d6c92fc46ebb3cb1c1,Poloniex: CVC,exchange,poloniex
+0x31d03f07178bcd74f9099afebd23b0ae30184ab5,Bithumb 8,exchange,bithumb
+0x31efc4aeaa7c39e54a33fdc3c46ee2bd70ae0a09,xPollinate: Transaction Manager,bridge,bridge;dex
+0x32598293906b5b17c27d657db3ad2c9b3f3e4265,Huobi 13,exchange,huobi
+0x32666b64e9fd0f44916e1378efb2cfa3b3b96e80,Ren: RenBridge,bridge,bridge;ren
+0x32be343b94f860124dc4fee278fdcbd38c102d88,Poloniex,exchange,poloniex
+0x3307c46a1e9633025d2e89658c7502a683585450,iSwap: Ethereum Bridge,bridge,bridge
+0x33683b94334eebc9bd3ea85ddbda4a86fb461405,Coinbene: Cold Wallet,exchange,cold-wallet
+0x33ddd548fe3a082d753e5fe721a26e1ab43e3598,Coinex 2,exchange,hot-wallet
+0x33fe5557e90a872a065f2acfd973847e33fc4532,MaskEX 4,exchange,maskex
+0x340d693ed55d7ba167d184ea76ea2fd092a35bdc,Uphold.com,exchange,fiat-gateway
+0x34189c75cbb13bdb4f5953cda6c3045cfca84a9e,Huobi 30,exchange,huobi
+0x345d8e3a1f62ee6b1d483890976fd66168e390f2,Binance 23,exchange,binance
+0x354e9fa5c6ee7e6092158a8c1b203ccac932d66d,Nexo: Deposit Funder,exchange,nexo
+0x35da6abcb08f2b6164fe380bb6c47bd8f2304d55,Coinone: Old Address 1,exchange,coinone
+0x35f517cab9a37bc31091c2f155d965af84e0bc85,Crypto.com: MultiSig 5,exchange,crypto-com
+0x35fb6f6db4fb05e6a4ce86f2c93691425626d4b1,,ofac,ofac-sanctions-lists
+0x3613ef1125a078ef96ffc898c4ec28d73c5b8c52,Tidex 1,exchange,tidex
+0x3666f603cc164936c1b87e207f36beba4ac5f18a,Hop Protocol: USDC Bridge,bridge,bridge;hop-protocol
+0x36a85757645e8e8aec062a1dee289c7d615901ca,Bitfinex 10,exchange,bitfinex
+0x36b01066b7fa4a0fdb2968ea0256c848e9135674,Poloniex: OMG,exchange,poloniex
+0x37acfef331e6063c8507c2a69c97b4f78c770a5a,InstaDapp: Maker Compound Bridge,bridge,bridge;instadapp
+0x3858a27eecb5f1144473e35a293cb1b2bda6dff4,Coinsquare 4,exchange,coinsquare
+0x390de26d772d2e2005c6d1d24afc902bae37a4bb,Upbit,exchange,upbit
+0x3980c9ed79d2c191a89e02fa3529c60ed6e9c04b,Metis Andromeda: Bridge,bridge,bridge;metis-andromeda
+0x39d9f4640b98189540a9c0edcfa95c5e657706aa,Huobi 40,exchange,huobi
+0x3ab28ecedea6cdb6feed398e93ae8c7b316b1182,BitMart 3,exchange,bitmart
+0x3ad9db589d201a710ed237c829c7860ba86510fc,,ofac,ofac-sanctions-lists
+0x3b0bc51ab9de1e5b7b6e34e5b960285805c41736,ShapeShift 6,exchange,shapeshift
+0x3b83cd1a8e516b6eb9f1af992e9354b15a6f9672,Bithumb: Old Address 4,exchange,bithumb;old-contract
+0x3be6d80fdce385358f5762998882efc282df7b9a,Celsius Network: Wallet 8,exchange,celsius-network
+0x3be8a7d4aa3e9b723a718e1b83fe8a8b5c37871c,Counterstake: WBTC Bridge,bridge,bridge
+0x3bf5416fed0b1d5b884b857e62a7681c0a04802a,Typhoon.Cash: 10 ETH,mixer,typhoon-cash
+0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d,,ofac,blocked;ofac-sanctions-lists
+0x3cd751e6b0078be393132286c442345e5dc49699,Coinbase 4,exchange,coinbase;fiat-gateway
+0x3cffd56b47b7b41c56258d9c7731abadc360e073,,ofac,ofac-sanctions-lists
+0x3d1d8a1d418220fd53c18744d44c182c46f47468,Bitkub: Hot Wallet 2,exchange,hot-wallet
+0x3d4cc8a61c7528fd86c55cfe061a78dcba48edd1,Hop Protocol: DAI Bridge,bridge,bridge;hop-protocol
+0x3e37627deaa754090fbfbb8bd226c1ce66d255e9,,ofac,ofac-sanctions-lists
+0x3e4a3a4796d16c0cd582c382691998f7c06420b6,Hop Protocol: USDT Bridge,bridge,bridge;hop-protocol
+0x3ed6f336141d7cbdbec9180631ca1a8d119ab855,"Typhoon.Cash: 50,000 cUSDT",mixer,typhoon-cash
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,Wormhole: Portal Token Bridge,bridge,bridge
+0x3eed23ea148d356a72ca695dbce2fceb40a32ce0,OMG Network V1: ETH Vault,bridge,bridge;layer-2;omg-network
+0x3efa30704d2b8bbac821307230376556cf8cc39e,Tornado.Cash: vTORN Token,mixer,tornado-cash
+0x3f5ce5fbfe3e9af3971dd833d26ba9b5c936f0be,Binance,exchange,binance
+0x3f615ba21bc6cc5d4a6d798c5950cc5c42937fbd,Tornado.Cash: L1 Unwrapper,mixer,tornado-cash
+0x3f7e77b627676763997344a1ad71acb765fc8ac5,Bitfinex 8,exchange,bitfinex
+0x3fda25f27211a138adf211f4c060f2149674be6d,BlockFi 4,exchange,blockfi
+0x401f6c983ea34274ec46f84d70b31c151321188b,Polygon (Matic): Plasma Bridge,bridge,bridge;layer-2;polygon-matic
+0x40ec5b33f54e0e8a33a975908c5ba1c14e5bbbdf,Polygon (Matic): ERC20 Bridge,bridge,bridge;polygon-matic
+0x4103c267fba03a1df4fe84bc28092d629fa3f422,Umbria: Narni Bridge,bridge,bridge
+0x416299aade6443e6f6e8ab67126e65a7f606eef5,Luno 2,exchange,fiat-gateway
+0x42436286a9c8d63aafc2eebbca193064d68068f2,OKX 11,exchange,okx
+0x426a61a2127fdd1318ec0edce02474f382fdad30,Harmony: ERC721 Bridge,bridge,bridge
+0x42da8a05cb7ed9a43572b5ba1b8f82a0a6e263dc,Yunbi 2,exchange,yunbi
+0x43298f9f91a4545df64748e78a2c777c580573d6,Across Protocol: Badger Bridge Pool,bridge,across-protocol;bridge
+0x43984d578803891dfa9706bdeee6078d80cfc79e,Kraken 11,exchange,kraken
+0x43a3be4ae954d9869836702afd10393d3a7ea417,Tornado.Cash: Old Trees,mixer,tornado-cash
+0x43de2d77bf8027e25dbd179b491e8d64f38398aa,deBridgeGate,bridge,bridge
+0x43f07efe28e092a0fe4ec5b5662022b461ffac80,COSS.io: Warm Wallet,exchange,coss-io
+0x44592b81c05b4c35efb8424eb9d62538b949ebbf,Binance 26,exchange,binance
+0x461249076b88189f8ac9418de28b365859e46bfd,OKX 9,exchange,okx
+0x46290b0c3a234e3d538050d8f34421797532a827,Multichain: Fusion Bridge,bridge,bridge;multichain
+0x4631018f63d5e31680fb53c11c9e1b11f1503e6f,LCX 2,exchange,lcx-ag;trading
+0x46340b20830761efd32832a74d7169b29feb9758,Crypto.com 2,exchange,crypto-com
+0x46705dfff24256421a05d056c29e81bdc09723b8,Huobi 12,exchange,huobi
+0x467194771dae2967aef3ecbedd3bf9a310c76c65,Optimism: L1 Escrow,bridge,bridge;layer-2;optimism
+0x4736dcf1b7a3d580672cce6e7c65cd5cc9cfba9d,"Tornado.Cash: 1,00 USDC",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x476b067cbff8acb805038e9daef5d51c7612d593,Coinsquare 5,exchange,coinsquare
+0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936,Tornado.Cash: 1 ETH,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x482f02e8bc15b5eabc52c6497b425b3ca3c821e8,Bitfinex 13,exchange,bitfinex
+0x48549a34ae37b12f6a30566245176994e17c6b4a,,ofac,blocked;ofac-sanctions-lists
+0x4859df02d1c7cd85c2a283708958aaa7728bad67,CelsiusX 3,exchange,celsius-network;defi
+0x48a0b5f7de8789a3962918c6df4a766c0c8857b0,Coinsquare 6,exchange,coinsquare
+0x48ab9f29795dfb44b36587c50da4b30c0e84d3ed,Huobi: Old Address 18,exchange,huobi;old-contract
+0x48c04ed5691981c42154c6167398f95e8f38a7ff,ChangeNOW 2,exchange,changenow
+0x48d466b7c0d32b61e8a82cd2bcf060f7c3f966df,Poloniex: GNO,exchange,poloniex
+0x48d7a6bbc428bca019a560cf3e8ea5364395aad3,OMG Network V1: Exit Game,bridge,bridge;layer-2;omg-network
+0x49517ca7b7a50f592886d4c74175f4c07d460a70,Huobi 38,exchange,huobi
+0x4976a4a02f38326660d17bf34b431dc6e2eb2327,Binance 20,exchange,binance
+0x4aa42145aa6ebf72e164c9bbc74fbd3788045016,Gnosis Chain: xDai Bridge,bridge,bridge;poa-network
+0x4ad64983349c49defe8d7a4686202d24b25d0ce8,KuCoin 4,exchange,kucoin
+0x4add6ab943e7908bb51e7878755d0ca322c898d6,Counterstake: USDC Bridge,bridge,bridge
+0x4b1a99467a284cc690e3237bc69105956816f762,AscendEX 2,exchange,ascendex
+0x4b36c488fcb66962159133b703870ad6cf44d3bf,Coinsquare 7,exchange,coinsquare
+0x4c36d2919e407f0cc2ee3c993ccf8ac26d9ce64e,POA Network: AMB-ETH-XDAI,bridge,bridge;poa-network
+0x4c766def136f59f6494f0969b1355882080cf8e0,Bitstamp 5,exchange,bitstamp
+0x4d19c0a5357bc48be0017095d3c871d9afc3f21d,OKX 17,exchange,okx
+0x4d34e61caf7a3622759d69e48ccdeb8dee5021e8,Harmony: ONE Bridge,bridge,bridge
+0x4d4ffb448194504242267585f0ea6f9de6a96de3,Hoo.com: Deposit Funder,exchange,hoo-com
+0x4d77a1144dc74f26838b69391a6d3b1e403d0990,Huobi 32,exchange,huobi
+0x4d9ff50ef4da947364bb9650892b2554e7be5e2b,Binance 19,exchange,binance
+0x4dbd4fc535ac27206064b68ffcf827b0a60bab3f,Arbitrum: Delayed Inbox,bridge,arbitrum-one;bridge;layer-2;nitro
+0x4e67df0f232c3bc985f8a63326d80ce3d9a40400,Multichain: Shiden Network Bridge,bridge,bridge;multichain
+0x4e9ce36e442e55ecd9025b9a6e0d88485d628a67,Binance 6,exchange,binance
+0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c,,ofac,ofac-sanctions-lists
+0x4f6742badb049791cd9a37ea913f2bac38d01279,Celsius Network: Wallet 5,exchange,celsius-network
+0x4fc16de11deac71e8b2db539d82d93be4b486892,Optics: ERC-20 Bridge,bridge,bridge;optics
+0x4fdd5eb2fb260149a3903859043e962ab89d8ed4,Bitfinex 5,exchange,bitfinex
+0x50002cdfe7ccb0c41f519c6eb0653158d11cd907,Layer Zero: Aptos Bridge,bridge,bridge;layer-2
+0x503828976d22510aad0201ac7ec88293211d23da,Coinbase 2,exchange,coinbase;fiat-gateway
+0x5041ed759dd4afc3a72b8192c143f72f4724081a,OKX 7,exchange,okx
+0x5068f49d99fdb3408e8429bd982f1507fc5f4b7d,"Typhoon.Cash: 5,000,000 cUSDT",mixer,typhoon-cash
+0x50d669f43b484166680ecc3670e4766cdb0945ce,Binance 33,exchange,binance
+0x51ca21ed46a9df3cb6f34624cbd482d312996730,Crypto.com: MultiSig,exchange,crypto-com
+0x520da65f3b9b93a5bb6a1db911de40ae197aa639,CelsiusX 2,exchange,celsius-network;defi
+0x521db06bf657ed1d6c98553a70319a8ddbac75a3,CREX24,exchange,crex24
+0x527653ea119f3e6a1f5bd18fbf4714081d7b31ce,Tornado.Cash: Trees,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x530e0a6993ea99ffc96615af43f327225a5fe536,BlockFi 6,exchange,blockfi
+0x533e3c0e6b48010873b947bddc4721b1bdff9648,Multichain: Old BSC Bridge,bridge,bridge;multichain
+0x53b6936513e738f44fb50d2b9476730c0ab3bfc1,,ofac,ofac-sanctions-lists
+0x53d284357ec70ce289d6d64134dfac8e511c8a3d,Kraken 6,exchange,cold-wallet;kraken
+0x5401dbf7da53e1c9dbf484e3d69505815f2f5e6e,Huobi 25,exchange,huobi
+0x5427fefa711eff984124bfbb1ab6fbf5e3da1820,Celer Network: cBridge V2,bridge,bridge
+0x5512d943ed1f7c8a43f3435c85f7ab68b30121b0,,ofac,blocked;ofac-sanctions-lists
+0x5521a68d4f8253fc44bfb1490249369b3e299a4a,Bithumb: Old Address 2,exchange,bithumb;old-contract
+0x558553d54183a8542f7832742e7b4ba9c33aa1e6,Bithumb 12,exchange,bithumb
+0x562680a4dc50ed2f14d75bf31f494cfe0b8d10a1,Hotbit 3,exchange,hotbit
+0x563b377a956c80d77a7c613a9343699ad6123911,ShapeShift 4,exchange,shapeshift
+0x564286362092d8e7936f0549571a803b203aaced,Binance 3,exchange,binance
+0x56e89a4b2e3924c336d52ce0ad98ff23e1a51627,Coinsquare 8,exchange,coinsquare
+0x56eddb7aa87536c09ccc2793473599fd21a8b17f,Binance 17,exchange,binance
+0x57ed6bd35a6ce815079855cd0b21331d1d5d0a0e,Multichain: Telos Bridge,bridge,bridge;multichain
+0x5861b8446a2f6e19a067874c133f04c578928727,Huobi 14,exchange,huobi
+0x58c2cb4a6bee98c309215d0d2a38d7f8aa71211c,Huobi 39,exchange,huobi
+0x58e8dcc13be9780fc42e8723d8ead4cf46943df2,Tornado.Cash: Relayer Registry,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x59448fe20378357f206880c58068f095ae63d5a5,Bitfinex 9,exchange,bitfinex
+0x59a5208b32e627891c389ebafc644145224006e8,HitBTC 2,exchange,hitbtc
+0x59e0cda5922efba00a57794faf09bf6252d64126,Bitkub: Hot Wallet 3,exchange,hot-wallet
+0x59fae149a8f8ec74d5bc038f8b76d25b136b9573,OKX 5,exchange,okx
+0x5a1d63d3e1303e89503f2a1ecb553328f148909d,Jointer: JNTR/e <> JNTR Bridge,bridge,bridge
+0x5a52e96bacdabb82fd05763e25335261b270efcb,Binance 28,exchange,binance
+0x5b31bb52bdd7006ae57f9d9506c0ff995229b63c,Anycoin Direct,exchange,fiat-gateway
+0x5c52cc7c96bde8594e5b77d5b76d042cb5fae5f2,OKX 18,exchange,okx
+0x5c985e89dde482efe97ea9f1950ad149eb73829b,Huobi 5,exchange,huobi
+0x5cab7692d4e94096462119ab7bf57319726eed2a,Tornado.Cash: Reward Swap,mixer,tornado-cash
+0x5cdaf83e077dbac2692b5864ca18b61d67453be8,ZKSwap: ZKSpace Bridge,bridge,bridge
+0x5d22045daceab03b158031ecb7d9d06fad24609b,Rhino.fi: Bridge,bridge,bridge;dex;layer-2;rhino-fi
+0x5d509a25f25190e77a1e46e72333788b1f069ce1,Counter Network,exchange,otc
+0x5d7f34372fa8708e09689d400a613eee67f75543,Binance 42,exchange,binance
+0x5e032243d507c743b061ef021e2ec7fcc6d3ab89,Upbit 3,exchange,upbit
+0x5efda50f22d34f262c29268506c5fa42cb56a1ce,Tornado.Cash: Governance,mixer,tornado-cash
+0x5f397b62502e255f68382791947d54c4b2d37f09,Deribit 8,exchange,deribit;derivatives
+0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2,Tornado.Cash: Team 1 Vesting,mixer,tornado-cash
+0x5f65f7b609678448494de4c87521cdf6cef1e932,Gemini 4,exchange,fiat-gateway;gemini
+0x5f6c97c6ad7bdd0ae7e0dd4ca33a4ed3fdabd4d7,Tornado.Cash: Fee Manager,mixer,tornado-cash
+0x5fd79d46eba7f351fe49bff9e87cdea6c821ef9f,Synthetix: L2 Deposit Escrow,bridge,bridge;layer-2;synthetix
+0x5fdcca53617f4d2b9134b29090c87d01058e27e9,Immutable X: Bridge,bridge,bridge;layer-2
+0x6025d96932d378be7d0a46343b437678a126ecca,Freewallet: Cold Wallet,exchange,cold-wallet
+0x60b45f993223dcb8bdf05e3391f7630e5a51d787,Huobi: Old Address 25,exchange,huobi;old-contract
+0x60d0cc2ae15859f69bf74dadb8ae3bd58434976b,ZB.com,exchange,zb-com
+0x610b717796ad172b316836ac95a2ffad065ceab4,Tornado.Cash: 1 WBTC,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x61189da79177950a7272c88c6058b96d4bcd6be2,Binance US,exchange,binance
+0x61edcdf5bb737adffe5043706e7c5bb1f1a56eea,Gemini 3,exchange,cold-wallet;gemini
+0x6262998ced04146fa42253a5c0af90ca02dfd2a3,Crypto.com,exchange,crypto-com
+0x629a7144235259336ea2694167f3c8b856edd7dc,Kryptono 2,exchange,kryptono
+0x636b76ae213358b9867591299e5c62b8d014e372,Huobi: Old Address 31,exchange,huobi;old-contract
+0x63f41034871535cee49996cc47719891fe03dff9,Deribit 10,exchange,deribit
+0x64192819ac13ef72bf6b5ae239ac672b43a9af08,Axie Infinity: Ronin Bridge V2,bridge,axie-infinity;bridge
+0x653477c392c16b0765603074f157314cc4f40c32,Tornado.Cash: Tree Update Verifier,mixer,tornado-cash
+0x6571d6be3d8460cf5f7d6711cd9961860029d85f,Synapse: Bridge Zap 3,bridge,bridge;synapse
+0x6596da8b65995d5feacff8c2936f0b7a2051b0d0,Gate.io: Deposit Funder,exchange,gate-io
+0x659a00c33263d9254fed382de81349426c795bb6,StarkNet: StarkGate DAI Bridge,bridge,bridge;starknet
+0x65a0947ba5175359bb457d3b34491edf4cbf7997,OKX 16,exchange,okx
+0x65f9b2e4d7aaeb40ffea8c6f5844d5ad7da257e0,Poloniex: NXC,exchange,poloniex
+0x667e23abd27e623c11d4cc00ca3ec4d0bd63337a,Arbitrum: Outbox,bridge,arbitrum;bridge;layer-2
+0x66a71dcef29a0ffbdbe3c6a460a3b5bc225cd675,LayerZero: Ethereum Endpoint,bridge,bridge
+0x66c57bf505a85a74609d2c83e94aabb26d691e1f,Kraken 12,exchange,kraken
+0x66f820a414680b5bcda5eeca5dea238543f42054,Bittrex 3,exchange,bittrex
+0x6748f50f686bfbca6fe8ad62b22228b87f31ff2b,Huobi 2,exchange,huobi
+0x674bdf20a0f284d710bc40872100128e2d66bd3f,Loopring: Exchange v2 Deposit,bridge,bridge;layer-2;loopring
+0x67703f7d089f3ac7c8c13a18b2381cbd7ee3eded,Crypto.com: MultiSig 6,exchange,crypto-com
+0x6795cf8eb25585eadc356ae32ac6641016c550f2,Poloniex: SNT,exchange,poloniex
+0x67d40ee1a85bf4a4bb7ffae16de985e8427b6b45,,ofac,blocked;ofac-sanctions-lists
+0x6880f6fd960d1581c2730a451a22eed1081cfd72,Fuel: Bridge,bridge,bridge;layer-2
+0x689c56aef474df92d44a1b70850f808488f9769c,KuCoin 2,exchange,kucoin
+0x68b22215ff74e3606bd5e6c1de8c2d68180c85f7,BitMart 2,exchange,bitmart
+0x69a722f0b5da3af02b4a205d6f0c285f4ed8f396,OKX 12,exchange,okx
+0x6a39909e805a3eadd2b61fff61147796ca6abb47,Optics: Bridge,bridge,bridge
+0x6a73f209d25cc9c089170cc5b54962e0c7614e0c,Coinsquare 9,exchange,coinsquare
+0x6acdfba02d390b97ac2b2d42a63e85293bcc160e,,ofac,ofac-sanctions-lists
+0x6b378be3c9642ccf25b1a27facb8ace24ac34a12,Deribit 5,exchange,deribit;derivatives
+0x6b71834d65c5c4d8ed158d54b47e6ea4ff4e5437,Poloniex: FOAM,exchange,poloniex
+0x6b76f8b1e9e59913bfe758821887311ba1805cab,Coinbase 9,exchange,coinbase
+0x6b7a87899490ece95443e979ca9485cbe7e71522,Multichain: Router V4,bridge,bridge;multichain
+0x6c85006eae121cf2444f0852cab9914607915df2,Genesis Trading: OTC Desk 4,exchange,otc
+0x6cc5f688a315f3dc28a7781717a9a798a59fda7b,OKX,exchange,derivatives;okx
+0x6d21266dfcf5541bee9f67c4837aaa72b3bf9303,Genesis Trading: OTC Desk 3,exchange,otc
+0x6d712f120bd65ad54a5f56670976788a044cb987,Coinsquare 10,exchange,coinsquare
+0x6de5bdc580f55bc9dacafcb67b91674040a247e3,ZKSwap: V2 Bridge,bridge,bridge;layer-2
+0x6ea6c65e14661c0bcab5bc862fe5e7d3b5630c2f,Gnosis: GEN-xGEN Bridge,bridge,bridge
+0x6edb9d6547befc3397801c94bb8c97d2e8087e2f,Huobi: Old Address 21,exchange,huobi;old-contract
+0x6f1ca141a28907f78ebaa64fb83a9088b02a8352,,ofac,ofac-sanctions-lists
+0x6f36a563b8f3e16e867e5dd71341eaee015473c2,"Typhoon.Cash: 500,000 cDAI",mixer,typhoon-cash
+0x6f48a3e70f0251d1e83a989e62aaa2281a6d5380,Huobi 22,exchange,huobi
+0x6f50c6bff08ec925232937b204b0ae23c488402a,Huobi: Old Address 5,exchange,huobi;old-contract
+0x6f531cf07f2d659dcfb371b1a7f4c0157a168332,MaskEX 5,exchange,maskex
+0x6f803466bcd17f44fa18975bf7c509ba64bf3825,Poloniex: USDC,exchange,poloniex
+0x6fb624b48d9299674022a23d92515e76ba880113,OKX 14,exchange,okx
+0x6fc82a5fe25a5cdb58bc74600a40a69c065263f8,Gemini 2,exchange,fiat-gateway;gemini
+0x700f6912e5753e91ea3fae877a2374a2db1245d7,Yunbi 3,exchange,yunbi
+0x701223ddb0626cd1f1672dd6e340f3b8a9c5b511,"Typhoon.Cash: Reward Pool 500,000 cUSDT",mixer,typhoon-cash
+0x7036a0555637b88c5a68c2a39799c7a9ab858c60,Typhoon.Cash: Verifier,mixer,typhoon-cash
+0x7061d86a274b398a1fb7cdb74b3abbc7601e105f,Coinsquare 11,exchange,coinsquare
+0x708396f17127c42383e3b9014072679b2f60b82f,Binance 11,exchange,binance
+0x70faa28a6b8d6829a4b1e649d26ec9a2a39ba413,ShapeShift 3,exchange,shapeshift
+0x7119cb953db332a3b60730d5d39e7b1ba5120e86,Genesis Trading: OTC Desk 5,exchange,otc
+0x71467da4c0b0db4e889da703e6ff1cd740f1f74a,MaskEX 6,exchange,maskex
+0x71507ee19cbc0c87ff2b5e05d161efe2aac4ee07,Crypto.com: MultiSig 2,exchange,crypto-com
+0x71660c4005ba85c37ccec55d0c4493e66fe775d3,Coinbase 1,exchange,coinbase;fiat-gateway
+0x7180eb39a6264938fdb3effd7341c4727c382153,Bitfinex: Old Address 2,exchange,bitfinex;old-contract
+0x721e3d8aa92d1f26936f6945f176415f66a88588,Celsius Network: Wallet 3,exchange,celsius-network
+0x722122df12d4e14e13ac3b6895a86e84145b6967,Tornado.Cash: Proxy,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x72a53cdbbcc1b9efa39c834a540550e23463aacb,Crypto.com 3,exchange,crypto-com
+0x72a5843cc08275c8171e582972aa4fda8c397b2a,,ofac,ofac-sanctions-lists
+0x72ce9c846789fdb6fc1f34ac4ad25dd9ef7031ef,Arbitrum One: L1 Gateway Router,bridge,arbitrum-one;bridge;layer-2;nitro
+0x7301cfa0e1756b71869e93d4e4dca5c7d0eb0aa6,Gnosis: Home Bridge,bridge,bridge
+0x7344e478574acbe6dac9de1077430139e17eec3d,Nexo 4,exchange,nexo
+0x734ac651dd95a339c633cded410228515f97faff,ZB.com: Deposit Funder,exchange,zb-com
+0x7355efc63ae731f584380a9838292c7046c1e433,Across Protocol: WETH Bridge Pool,bridge,across-protocol;bridge
+0x737901bea3eeb88459df9ef1be8ff3ae1b42a2ba,Aztec: Private Rollup Bridge,bridge,bridge;layer-2
+0x738cf6903e6c4e699d1c2dd9ab8b67fcdb3121ea,KuCoin 12,exchange,kucoin
+0x73f8fc2e74302eb2efda125a326655acf0dc2d1b,Huobi 35,exchange,huobi
+0x742d35cc6634c0532925a3b844bc454e4438f44e,Bitfinex 2,exchange,bitfinex
+0x746aebc06d2ae31b71ac51429a19d54e797878e9,Tornado.Cash: Mining v2,mixer,tornado-cash
+0x74af8a878317e0f6e72e302fbcdf5f3009186398,Counterstake: Bridge,bridge,bridge
+0x756c4628e57f7e7f8a459ec2752968360cf4d1aa,Tornado.Cash: Echoer,mixer,tornado-cash
+0x75a83599de596cbc91a1821ffa618c40e22ac8ca,Huobi: Old Address 17,exchange,huobi;old-contract
+0x75ace7a086ea0fb1a79e43cc6331ad053d8c67cb,Gluon Network,bridge,bridge;layer-2
+0x75db8b92937f8f86213e523788ab9f066efde3fe,Celsius Network: Wallet 2,exchange,celsius-network;loans
+0x765277eebeca2e31912c9946eae1021199b39c61,Multichain: Router V4 2,bridge,bridge;multichain
+0x77021d475e36b3ab1921a0e3a8380f069d3263de,Deribit 9,exchange,deribit;derivatives
+0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec,Bitfinex: Hot Wallet,exchange,bitfinex
+0x7758e507850da48cd47df1fb5f875c23e3340c50,Crypto.com 4,exchange,crypto-com
+0x77696bb39917c91a0c3908d577d5e322095425ca,Coinbase 11,exchange,coinbase
+0x77777feddddffc19ff86db637967013e6c6a116c,Tornado.Cash: TORN Token,mixer,tornado-cash
+0x7793cd85c11a924478d358d49b05b37e91b5810f,Gate.io 2,exchange,gate-io
+0x77c08248c93ab53ff734ac555c932f8b9089d4c9,Tornado.Cash: Team 3 Vesting,mixer,tornado-cash
+0x794d28ac31bcb136294761a556b68d2634094153,Huobi 29,exchange,huobi
+0x7a10ec7d68a048bdae36a70e93532d31423170fa,Bgogo 1,exchange,bgogo
+0x7a1ba53c0e2d218df39e76e4efbf0455978cc23e,Coinone: Deposit Funder,exchange,coinone
+0x7abe0ce388281d2acf297cb089caef3819b13448,FTX US,exchange,ftx
+0x7ac724cac6e4ddc24c102b1006f41bc8a6a5c1c5,MaskEX 7,exchange,maskex
+0x7c195d981abfdc3ddecd2ca0fed0958430488e34,Coinbase 12,exchange,coinbase
+0x7db418b5d567a4e0e8c59ad71be1fce48f3e6107,,ofac,blocked;ofac-sanctions-lists
+0x7de3e919d1d7e5f1b1b27bdb3575b65c5874a5f6,Celsius Network: Wallet,exchange,celsius-network;loans
+0x7dfe9a368b6cf0c0309b763bb8d16da326e8f46e,Binance 22,exchange,binance
+0x7e0616656934a09373b1e1114de2c20a77513d16,MaskEX 8,exchange,maskex
+0x7e7669bdff02f2ee75b68b91fb81c2b38f9228c2,Gnosis: Foreign Bridge,bridge,bridge
+0x7eb6c83ab7d8d9b8618c0ed973cbef71d1921ef2,OKX 20,exchange,okx
+0x7ee87dd5bb9924cb85ca2916bd4e04299d3a8ecc,Coinsquare 12,exchange,coinsquare
+0x7ef35bb398e0416b81b019fea395219b65c52164,Huobi 17,exchange,huobi
+0x7f19720a857f834887fc9a7bc0a0fbe7fc7f8102,,ofac,blocked;ofac-sanctions-lists
+0x7f2118fd5016df11fa82b7d93a8badb4e3251ec7,Coinsquare 13,exchange,coinsquare
+0x7f367cc41522ce07553e823bf3be79a889debe1b,,ofac,blocked;ofac-sanctions-lists
+0x7ff9cfad3877f21d41da833e2f775db0569ee3d9,,ofac,ofac-sanctions-lists
+0x808b4da0be6c9512e948521452227efc619bea52,BlockFi 5,exchange,blockfi
+0x80b62f0ea7a89bbc4df4c95e2ad363e5c153b80e,MaskEX 9,exchange,maskex
+0x8103683202aa8da10536036edef04cdd865c225e,Bitfinex 20,exchange,bitfinex
+0x823c8e533657b0004b5ab8553d84502ba2e571f7,MaskEX 10,exchange,maskex
+0x82be7cfef05b70c4af47f8fd70f636201121341b,Coinsquare 14,exchange,coinsquare
+0x8315177ab297ba92a06054ce80a67ed4dbd7ed3a,Arbitrum: Bridge,bridge,arbitrum;arbitrum-one;bridge;nitro
+0x833f3b6faa717079fb3a1030f6207c57b1c591bd,MaskEX 11,exchange,maskex
+0x8365efb25d0822aaf15ee1d314147b6a7831c403,Remitano: Deposit Funder,exchange,remitano
+0x841ce48f9446c8e281d3f1444cb859b4a6d0738c,Celer Network: cBridge,bridge,bridge;celer-network
+0x8484ef722627bf18ca5ae6bcf031c23e6e922b30,Polygon (Matic): Ether Bridge,bridge,bridge;polygon-matic
+0x84e1f49a6b65882c7365b6a775999cfcb481f22f,Celsius Network: Wallet 7,exchange,celsius-network
+0x8533a0bd9310eb63e7cc8e1116c18a3d67b1976a,Hotbit 2,exchange,hotbit
+0x8550e644d74536f1df38b17d5f69aa1bfe28ae86,Korbit 3,exchange,korbit
+0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c,,ofac,ofac-sanctions-lists
+0x8589427373d6d84e98730d7795d8f6f8731fda16,Tornado.Cash: Donate,mixer;ofac,donate;ofac-sanctions-lists;tornado-cash
+0x85b931a32a0725be14285b66f1a22178c672d69b,Binance 10,exchange,binance
+0x8623c08a4b880799cf65e75137ec9759db336637,Coinsquare 15,exchange,coinsquare
+0x867ffb5a3871b500f65bdfafe0136f9667deae06,LocalEthereum 1,exchange,marketplace;otc
+0x86ca49d37015a8541642b1b5a90af0115ec61994,Undead Blocks: Bridge,bridge,bridge
+0x8758559975f35dd7d6f05fd59d3948eb43802d4a,Bitsler.com: USDT,exchange,gambling;hot-wallet
+0x876eabf441b2ee5b5b0554fd502a8e0600950cfa,Bitfinex 3,exchange,bitfinex
+0x87bcb3038988ca2a89605ffa8f237fb78df1c3ae,Multichain: Fuse Bridge,bridge,bridge;multichain
+0x88392c6706c7f421d37276090147311cf64b2a2b,Typhoon.Cash: cDAI Reserve,mixer,typhoon-cash
+0x88a69b4e698a4b090df6cf5bd7b2d47325ad30a3,Nomad: ERC20 Bridge,bridge,bridge
+0x88ad09518695c6c3712ac10a214be5109a655671,Gnosis Chain: Omni Bridge,bridge,bridge;poa-network
+0x88bd4d3e2997371bceefe8d9386c6b5b4de60346,KuCoin 14,exchange,kucoin
+0x88d34944cf554e9cccf4a24292d891f620e9c94f,Bithumb 1,exchange,bithumb
+0x88e343f4599292c2cffe683c1bb93cd3480bdbab,PXN: Cold Wallet,exchange,cold-wallet
+0x88fd245fedec4a936e700f9173454d1931b4c307,Tornado.Cash: Reward Verifier,mixer,tornado-cash
+0x892e9e24aea3f27f4c6e9360e312cce93cc98ebe,Binance 30,exchange,binance
+0x893246facf345c99e4235e5a7bbee7404c988b96,Hop Protocol: SNX Bridge,bridge,bridge;hop-protocol
+0x8958618332df62af93053cb9c535e26462c959b0,Cobinhood 1,exchange,cobinhood
+0x89813b57ae92e74fb808eb7639d3a0050c9b3d7d,Coinsquare 16,exchange,coinsquare
+0x899b5d52671830f567bf43a14684eb14e1f945fe,KuCoin 8,exchange,kucoin
+0x89e51fa8ca5d66cd220baed62ed01e8951aa7c40,Kraken 7,exchange,kraken
+0x89fd00b8d2dcee0f40d8699970115bb861241a54,OKX: Deposit Funder 3,exchange,okx
+0x8a6a17f1a3da0f407a67bf8e076ed7f678d85f29,Portto: Hot Wallet,exchange,hot-wallet
+0x8aabba0077f1565df73e9d15dd3784a2b0033dad,Huobi: Old Address 22,exchange,huobi;old-contract
+0x8aceab8167c80cb8b3de7fa6228b889bb1130ee8,Celsius Network: Wallet 11,exchange,celsius-network
+0x8b47ed08fd5f134c57b826fbd33e1de121de880d,Celsius Network: Wallet 6,exchange,celsius-network
+0x8cc49fe67a4bd7a15674c4ffd4e969d94304bbbf,Multichain: Syscoin Bridge,bridge,bridge;multichain
+0x8d1f2ebfaccf1136db76fdd1b86f1dede2d23852,CoinList 2,exchange,coinlist
+0x8d451ae5ee8f557a9ce7a9d7be8a8cb40002d5cb,Poloniex: KNC,exchange,poloniex
+0x8d6f396d210d385033b348bcae9e4f9ea4e045bd,Gemini 6,exchange,fiat-gateway;gemini
+0x8e080c5d233f2a14a37d024c0382bf0585146993,Coinsquare 17,exchange,coinsquare
+0x8e8bc99b79488c276d6f3ca11901e9abd77efea4,Huobi: Old Address 13,exchange,huobi;old-contract
+0x8eb8a3b98659cce290402893d0123abb75e3ab28,Avalanche: Bridge,bridge,avalanche;bridge
+0x8eca806aecc86ce90da803b080ca4e3a9b8097ad,ZKSwap,bridge,bridge;layer-2
+0x8ed95d1746bf1e4dab58d8ed4724f1ef95b20db0,0x: Erc20 Bridge Proxy,bridge,0x-protocol;bridge
+0x8f22f2063d253846b53609231ed80fa571bc0c8f,Binance 13,exchange,binance
+0x8f80c66c70cbc52009babb04c1cadf9b40109289,Binance: Deposit Funder 2,exchange,binance
+0x8f92e7353b180937895e0c5937d616e8ea1a2bb9,Phala Network: Main Bridge Contract,bridge,bridge
+0x8fa8af91c675452200e49b4683a33ca2e1a34e42,Bithumb: Old Address 3,exchange,bithumb;old-contract
+0x901bb9583b24d97e995513c6778dc6888ab6870e,,ofac,ofac-sanctions-lists
+0x904cc2b2694ffa78f04708d6f7de205108213126,Deribit,exchange,deribit;derivatives
+0x905b63fff465b9ffbf41dea908ceb12478ec7601,Tornado.Cash: Old Proxy,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x90e9ddd9d8d5ae4e3763d0cf856c97594dea7325,Huobi 20,exchange,huobi
+0x90f49e24a9554126f591d28174e157ca267194ba,Huobi: Old Address 19,exchange,huobi;old-contract
+0x910695e5c7c14499b554fb132a9710988a42fc38,Coinsquare 18,exchange,coinsquare
+0x910cbd523d972eb0a6f4cae4618ad62622b39dbf,Tornado.Cash: 10 ETH,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x914f986a44acb623a277d6bd17368171fcbe4273,Hop Protocol: HOP Bridge,bridge,bridge;hop-protocol
+0x917334942eee7c32dcccfbde975f3e0ac30efac4,Celsius Network: Wallet 10,exchange,celsius-network
+0x91dfa9d9e062a50d2f351bfba0d35a9604993dac,Huobi: Old Address 12,exchange,huobi;old-contract
+0x91e9a131446ab538d30746c79d43908faef3f289,Celsius Network: Wallet 9,exchange,celsius-network
+0x923e0a17f49fb03d936f2af2d59d379c615f5447,Multichain: KCC Bridge,bridge,bridge;multichain
+0x926fc576b7facf6ae2d08ee2d4734c134a743988,Huobi 15,exchange,huobi
+0x9280e0ffdfae4ec895fdf4d4978c9e1b869eb774,Evo DeFi: Bridge,bridge,bridge
+0x92dbd8e0a46edd62aa42d1f7902d0e496bddc15a,Azbit,exchange,hot-wallet
+0x9430801ebaf509ad49202aabc5f5bc6fd8a3daf8,Binance: Deposit Funder,exchange,binance
+0x94a1b5cdb22c43faab4abeb5c74999895464ddaf,Tornado.Cash: Mixer 1,mixer;ofac,ethereum-mixer;ofac-sanctions-lists;tornado-cash
+0x94c92f096437ab9958fc0a37f09348f30389ae79,Tornado.Cash: Poseidon 2,mixer,tornado-cash
+0x956e0dbecc0e873d34a5e39b25f364b2ca036730,Huobi: Old Address 4,exchange,huobi;old-contract
+0x95a9bd206ae52c4ba8eecfc93d18eacdd41c88cc,Coinbase 13,exchange,coinbase
+0x9696f59e4d72e237be84ffd425dcad154bf96976,Binance 18,exchange,binance
+0x96e471b5945373de238963b4e032d3574be4d195,0xHabitat: Rollup Bridge,bridge,bridge;layer-2
+0x97c77fbf8990fa2442f1e97001ce91ac7333bf80,Genesis Trading: OTC Desk 6,exchange,otc
+0x980a4732c8855ffc8112e6746bd62095b4c2228f,Hoo.com,exchange,hoo-com
+0x9852360ba26e8011ee9278babe74829d5ee56e19,"Typhoon.Cash: 50,000 cDAI",mixer,typhoon-cash
+0x986a2fca9eda0e06fbf7839b89bfc006ee2a23dd,AscendEX 3,exchange,ascendex
+0x98ec059dc3adfbdd63429454aeb0c990fba4a128,OKX 6,exchange,okx
+0x98f3c9e6e3face36baad05fe09d375ef1464288b,Wormhole: Ethereum Core Bridge,bridge,bridge
+0x993b7fcba51d8f75c2dfaec0d17b6649ee0c9068,Hoo.com 3,exchange,hoo-com
+0x99c9fc46f92e8a1c0dec1b1747d010903e884be1,Optimism: Gateway,bridge,bridge;layer-2;optimism
+0x9a755332d874c893111207b0b220ce2615cd036f,Huobi: Old Address 32,exchange,huobi;old-contract
+0x9a8c4bdcd75cfa1059a6e453ac5ce9d3f5c82a35,Fantom: Bridge,bridge,bridge
+0x9a9bed3eb03e386d66f8a29dc67dc29bbb1ccb72,Bitstamp 3,exchange,bitstamp
+0x9acbb72cf67103a30333a32cd203459c6a9c3311,Paribu 5,exchange,paribu
+0x9ad122c22b14202b4490edaf288fdb3c7cb3ff5e,"Tornado.Cash: 100,000 USDT",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0x9b436168dd080f1f95d1919258c64590263c0dae,CelsiusX 1,exchange,celsius-network;defi
+0x9c67e141c0472115aa1b98bd0088418be68fd249,HitBTC 1,exchange,hitbtc
+0x9c6d4a1922eed56ee9de148c5ba9b1b477fecbb6,Coinsquare 19,exchange,coinsquare
+0x9cc2dce817093ceea82bb67a4cf43131fa354c06,Liquid 4,exchange,fiat-gateway;liquid
+0x9cdb933edab885bb767658b9ed5c3800bc1d761b,Typhoon.Cash: 1 ETH,mixer,typhoon-cash
+0x9e6316f44baeeee5d41a1070516cc5fa47baf227,ShapeShift 2,exchange,shapeshift
+0x9eebb2815dba2166d8287afa9a2c89336ba9deaa,Huobi: Old Address 27,exchange,huobi;old-contract
+0x9f1bb5349d481065561a84cbd7f84982fd533359,MaskEX 12,exchange,maskex
+0x9f4cda013e354b8fc285bf4b9a60460cee7f7ea9,,ofac,blocked;ofac-sanctions-lists
+0xa090e606e30bd747d4e6245a1517ebe430f0057e,Coinbase: Miscellaneous,exchange,coinbase
+0xa0c68c638235ee32657e8f720a23cec1bfc77c77,Polygon (Matic): Bridge,bridge,bridge;polygon-matic
+0xa0e1c89ef1a489c9c7de96311ed5ce5d32c20e4b,,ofac,ofac-sanctions-lists
+0xa0f6121319a34f24653fb82addc8dd268af5b9e1,Deribit 2,exchange,deribit;derivatives
+0xa0ff1e0f30b5dda2dc01e7e828290bc72b71e57d,Bithumb 4,exchange,bithumb
+0xa10c7ce4b876998858b1a9e12b10092229539400,Arbitrum: DAI L1 Escrow,bridge,arbitrum;bridge
+0xa12431d0b9db640034b0cdfceef9cce161e62be4,HitBTC 3,exchange,hitbtc
+0xa160cdab225685da1d56aa342ad8841c3b53f291,Tornado.Cash: 100 ETH,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xa193c943980a9340f306b3d59deb183dc501b35f,Coinhako: Old Address,exchange,coinhako;old-contract
+0xa1d8d972560c2f8144af871db508f0b0b10a3fbf,KuCoin 3,exchange,kucoin
+0xa23d7dd4b8a1060344caf18a29b42350852af481,Huobi: Old Address 26,exchange,huobi;old-contract
+0xa2569370a9d4841c9a62fc51269110f2eb7e0171,Synapse: Bridge Zap 1,bridge,bridge;synapse
+0xa26a8e242a7470476df1dc11ded5dbc9fca610fa,BlockFi 2,exchange,blockfi
+0xa310b3eeca53b9c115af529faf92bb5ca4b41494,MaskEX 13,exchange,maskex
+0xa344c7ada83113b3b56941f6e85bf2eb425949f3,Binance 27,exchange,binance
+0xa3a7b6f88361f48403514059f1f16c8e78d60eec,Arbitrum One: L1 ERC20 Gateway,bridge,arbitrum-one;bridge;layer-2;nitro
+0xa3c1e324ca1ce40db73ed6026c4a177f099b5770,Bittrex: Controller,exchange,bittrex
+0xa4108aa1ec4967f8b52220a4f7e94a8201f2d906,Gravity Bridge: Bridge,bridge,bridge
+0xa4e71851a8c8eaefeb20a994159f4a443e46059b,MaskEX 14,exchange,maskex
+0xa60c772958a3ed56c1f15dd055ba37ac8e523a0d,"Tornado.Cash: 500,000 cUSDC",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xa68d85df56e733a06443306a095646317b5fa633,Polygon: Hermez,bridge,bridge;layer-2
+0xa6baaed2053058a3c8f11e0c7a9716304454b09e,0x: Uniswap Bridge,bridge,0x-protocol;bridge
+0xa7e15ef7c01b58ebe5ef74aa73625ae4b11fe754,Deribit 4,exchange,deribit;derivatives
+0xa7e5d5a720f06526557c513402f2e6b5fa20b008,,ofac,blocked;ofac-sanctions-lists
+0xa7efae728d2936e78bda97dc267687568dd593f3,OKX 3,exchange,okx
+0xa83b11093c858c86321fbc4c20fe82cdbd58e09e,Kraken 14,exchange,kraken
+0xa8660c8ffd6d578f657b72c0c811284aef0b735e,Huobi 8,exchange,huobi
+0xa910f92acdaf488fa6ef02174fb86208ad7722ba,Poloniex 4,exchange,poloniex
+0xa929022c9107643515f5c777ce9a910f0d1e490c,HECO Chain: Bridge,bridge,bridge
+0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43,Coinbase 10,exchange,coinbase
+0xaa9fa73dfe17ecaa2c89b39f0bb2779613c5fc3b,Poloniex: BAT,exchange,poloniex
+0xaad8ad7dfa05bc354e011890dd61636842c2cb96,OKX: Deposit Funder 4,exchange,okx
+0xab11204cfeaccffa63c2d23aef2ea9accdb0a0d5,Poloniex: REP,exchange,poloniex
+0xab5c66752a9e8167967685f1450532fb96d5d24f,Huobi 1,exchange,derivatives;huobi;otc
+0xab7c74abc0c4d48d1bdad5dcb26153fc8780f83e,Bitfinex: MultiSig 1,exchange,bitfinex
+0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4,Binance JEX,exchange,binance;derivatives
+0xabc74170f3cb8ab352820c39cc1d1e05ce9e41d3,Paribu 4,exchange,paribu
+0xabea9132b05a70803a4e85094fd0e1800777fbef,zkSync,bridge,bridge;layer-2
+0xad68942a95fdd56594aa5cf862b358790e37834c,HitBTC: Deposit Funder 2,exchange,hitbtc
+0xadb2b42f6bd96f5c65920b9ac88619dce4166f94,Huobi 7,exchange,huobi
+0xae0ee0a63a2ce6baeeffe56e7714fb4efe48d419,StarkNet: StarkGate ETH Bridge,bridge,bridge;starknet
+0xae2d4617c862309a3d75a0ffb358c7a5009c673f,Kraken 10,exchange,kraken
+0xae45a8240147e6179ec7c9f92c5a18f9a97b3fca,Crypto.com: Deposit Funder,exchange,crypto-com
+0xaeaac358560e11f52454d997aaff2c5731b6f8a6,"Tornado.Cash: 5,000 cUSDC",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xaf1931c20ee0c11bea17a41bfbbad299b2763bc0,Luno 1,exchange,fiat-gateway
+0xb04e030140b30c27bcdfaafffa98c57d80eda7b4,Tornado.Cash: Community Fund,mixer,multisig;tornado-cash
+0xb1c8094b234dce6e03f10a5b673c1d8c69739a00,"Tornado.Cash: 500,000 cDAI",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xb20c66c4de72433f3ce747b58b86830c459ca911,Tornado.Cash: Instance Registry,mixer,tornado-cash
+0xb2535b988dce19f9d71dfb22db6da744acac21bf,Arbitrum Nova: L1 ERC20 Gateway,bridge,arbitrum;arbitrum-nova;bridge;nitro
+0xb26314635252b4ee8b454423e5299a092dea8a4a,Celsius Network: Wallet 4,exchange,celsius-network;loans
+0xb2a48f542dc56b89b24c04076cbe565b3dc58e7b,Huobi: Old Address 9,exchange,huobi;old-contract
+0xb2cc3cdd53fc9a1aeaf3a68edeba2736238ddc5d,TopBTC,exchange,topbtc
+0xb302bfe9c246c6e150af70b1caaa5e3df60dac05,Gemini 5,exchange,fiat-gateway;gemini
+0xb36efd48c9912bd9fd58b67b65f7438f6364a256,ShapeShift: Binance Deposit,exchange,shapeshift
+0xb3f923eabaf178fc1bd8e13902fc5c61d3ddef5b,Wintermute: Binance Deposit,exchange,binance
+0xb43432ec23e228fb7cb0fa52968949458b509f4f,Tornado.Cash: Team 5 Vesting,mixer,tornado-cash
+0xb4460b75254ce0563bb68ec219208344c7ea838c,Bithumb 6,exchange,bithumb
+0xb4cd0386d2db86f30c1a11c2b8c4f4185c1dade9,Huobi 31,exchange,huobi
+0xb541fc07bc7619fd4062a54d96268525cbc6ffef,Tornado.Cash: Mixer 2,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xb5d85cbf7cb3ee0d56b3bb207d5fc4b82f43f511,Coinbase 5,exchange,coinbase;fiat-gateway
+0xb6aac3b56ff818496b747ea57fcbe42a9aae6218,QuadrigaCX 2,exchange,quadrigacx
+0xb726da4fbdc3e4dbda97bb20998cf899b0e727e0,Cobinhood 2,exchange,cobinhood
+0xb739d0895772dbb71a89a3754a160269068f0d45,Coinbase 14,exchange,coinbase
+0xb794f5ea0ba39494ce839613fffba74279579268,Poloniex 3,exchange,poloniex
+0xb8901acb165ed027e32754e0ffe830802919727f,Hop Protocol: Ethereum Bridge,bridge,bridge;hop-protocol
+0xb8cf411b956b3f9013c1d0ac8c909b086218207c,Remitano 1,exchange,fiat-gateway;remitano
+0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,KuCoin 15,exchange,kucoin
+0xb98454270065a31d71bf635f6f7ee6a518dfb849,Hop Protocol: WBTC Bridge,bridge,bridge;hop-protocol
+0xb9a4873d8d2c22e56b8574e8605644d08e047549,Huobi: Old Address 14,exchange,huobi;old-contract
+0xb9ea2293f79779293b09a51e900c780989980820,"Typhoon.Cash: 500,000 cUSDT",mixer,typhoon-cash
+0xb9ee1e551f538a464e8f8c41e9904498505b49b0,Coinex,exchange,hot-wallet
+0xba214c1c1928a32bffe790263e38b4af9bfcd659,"Tornado.Cash: 50,000 cDAI",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xba826fec90cefdf6706858e5fbafcb27a290fbe0,Upbit 2,exchange,upbit
+0xba8da9dcf11b50b03fd5284f164ef5cdef910705,Multichain: Router V6,bridge,bridge;multichain
+0xbb3400f107804dfb482565ff1ec8d8ae66747605,StarkNet: StarkGate USDT Bridge,bridge,bridge;starknet
+0xbb5a0408fa54287b9074a2f47ab54c855e95ef82,Bithumb: Old Address 1,exchange,bithumb;old-contract
+0xbb93e510bbcd0b7beb5a853875f9ec60275cf498,Tornado.Cash: 10 WBTC,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xbbbd1bbb4f9b936c3604906d7592a644071de884,Allbridge: Bridge,bridge,bridge
+0xbd2ec7c608a06fe975dbdca729e84dedb34ecc21,Poloniex: LOOM,exchange,poloniex
+0xbd8ef191caa1571e8ad4619ae894e07a75de0c35,Paribu 1,exchange,paribu
+0xbe0eb53f46cd790cd13851d5eff43d12404d33e8,Binance 7,exchange,binance;cold-wallet
+0xbe921ea3bd0c879a8688b7fabe6b3c8a471df90d,MaskEX 15,exchange,maskex
+0xbfa25a8d992c343fceea9011dc5bc3813f2c96a6,Typhoon.Cash: Reward Pool 1 ETH,mixer,typhoon-cash
+0xc098b2a3aa256d2140208c3de6543aaef5cd3a94,FTX Exchange 2,exchange,ftx
+0xc0c704bfc375b3fc657bc378b1cfee009194e2b3,LCX,exchange,lcx-ag
+0xc0e30823e5e628df8bc9bf2636a347e1512f0ecb,Poloniex: MANA,exchange,poloniex
+0xc10ef9f491c9b59f936957026020c321651ac078,Multichain: anyCall V6,bridge,bridge;multichain
+0xc145990e84155416144c532e31f89b840ca8c2ce,THORSwap: RouterV2,bridge,bridge;dex
+0xc1da8f69e4881efe341600620268934ef01a3e63,Bithumb 5,exchange,bithumb
+0xc2a3829f459b3edd87791c74cd45402ba0a20be3,,ofac,ofac-sanctions-lists
+0xc3877028655ebe90b9447dd33de391c955ead267,Tornado.Cash: Team 4 Vesting,mixer,tornado-cash
+0xc3c8e0a39769e2308869f7461364ca48155d1d9e,Binance 24,exchange,binance
+0xc3edbb9c181016cef5d76491f835930e9c8c4d2c,MaskEX 16,exchange,maskex
+0xc455f7fd3e0e12afd51fba5c106909934d8a0e4a,,ofac,blocked;ofac-sanctions-lists
+0xc4d75abab14ef006d5ac9fe901a8ed616c4e2627,Coinsquare 20,exchange,coinsquare
+0xc4eb4781436362600edee633ac656d649109ecbf,Typhoon.Cash: Hasher,mixer,typhoon-cash
+0xc5451b523d5fffe1351337a221688a62806ad91a,OKX 10,exchange,okx
+0xc564ee9f21ed8a2d8e7e76c085740d5e4c5fafbe,Multichain: Fantom Bridge,bridge,bridge;multichain
+0xc56fefd1028b0534bfadcdb580d3519b5586246e,Bitfinex 11,exchange,bitfinex
+0xc578cbaf5a411dfa9f0d227f97dadaa4074ad062,Celer Network: cBridge 2.0,bridge,bridge;celer-network
+0xc5a93444cc4da6efb9e6fc6e5d3cb55a53b52396,OKX: Deposit Funder,exchange,okx
+0xc5b611f502a0dcf6c3188fd494061ae29b2baa4f,Bitstamp 6,exchange,bitstamp
+0xc61b9bb3a7a0767e3179713f3a5c7a9aedce193c,Bitfinex: MultiSig 3,exchange,bitfinex
+0xc6bed363b30df7f35b601a5547fe56cd31ec63da,Kraken 8,exchange,kraken
+0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828,Bitfinex: MultiSig 2,exchange,bitfinex
+0xc708a1c712ba26dc618f972ad7a187f76c8596fd,OKX 13,exchange,okx
+0xc837f51a0efa33f8eca03570e3d01a4b2cf97ffd,Huobi: Old Address 29,exchange,huobi;old-contract
+0xc840838bc438d73c16c2f8b22d2ce3669963cd48,Arbitrum Nova: L1 Gateway Router,bridge,arbitrum;arbitrum-nova;bridge;nitro
+0xc882b111a75c0c657fc507c04fbfcd2cc984f071,Gate.io 5,exchange,gate-io
+0xc9b4dff1ce5384c7014579099e63ea0092e14ed5,Typhoon.Cash: ETH Reserve Pool,mixer,typhoon-cash
+0xc9cf0ec93d764f5c9571fd12f764bae7fc87c84e,Upbit: Cold Wallet,exchange,cold-wallet;upbit
+0xca0840578f57fe71599d29375e16783424023357,Tornado.Cash: L1 Helper,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xcac725bef4f114f728cbcfd744a731c2a463c3fc,Huobi 34,exchange,huobi
+0xcad621da75a66c7a8f4ff86d30a2bf981bfc8fdd,KuCoin 10,exchange,kucoin
+0xcafb10ee663f465f9d10588ac44ed20ed608c11e,Bitfinex: Old Address 1,exchange,bitfinex;old-contract
+0xcba38020cd7b6f51df6afaf507685add148f6ab6,OKX 8,exchange,okx
+0xcd38b15a419491c7c1238b0659f65c755792e257,Phala Network: ERC20 Bridge Handler,bridge,bridge
+0xcd9d4988c0ae61887b075ba77f08cbfad2b65068,Synthetix: L2 Deposit,bridge,bridge;layer-2;synthetix
+0xcdd83050f045ab31b884f0dc49581bc7b3e0b84c,Multichain: Velas Bridge,bridge,bridge;multichain
+0xce1bf8e51f8b39e51c6184e059786d1c0eaf360f,Bgogo 2,exchange,bgogo
+0xcee284f754e854890e311e3280b767f80797180d,Arbitrum One: L1 Arb - Custom Gateway,bridge,arbitrum-one;bridge;layer-2;nitro
+0xcfee6efec3471874022e205f4894733c42cbbf64,Deribit 7,exchange,deribit;derivatives
+0xcffad3200574698b78f32232aa9d63eabd290703,Crypto.com 5,exchange,crypto-com
+0xd03be958e6b8da2d28ac8231a2291d6e4f0a7ea7,Korbit 4,exchange,korbit
+0xd093f2ee92cf32b4d3ebefd965447415074dd6c8,Coinsquare 23,exchange,coinsquare
+0xd0ec209ad2134899148bec8aef905a6e9997456a,Hoo.com 2,exchange,hoo-com
+0xd10e08325c0e95d59c607a693483680fe5b755b3,Huobi: Old Address 28,exchange,huobi;old-contract
+0xd1560b3984b7481cd9a8f40435a53c860187174d,COSS.io: Old Warm Wallet,exchange,coss-io
+0xd1669ac6044269b59fa12c5822439f609ca54f41,CoinList 1,exchange,coinlist
+0xd20b405e0d56e68e9b111baa9e413410b419e48a,"Typhoon.Cash: Reward Pool 5,000,000 cDAI",mixer,typhoon-cash
+0xd21be7248e0197ee08e0c20d4a96debdac3d20af,"Tornado.Cash: 5,000,000 cDAI",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xd2276af80582cac230edc4c42e9a9c096f3c09aa,Coinbase: Deposit 1,exchange,coinbase
+0xd24400ae8bfebb18ca49be86258a3c749cf46853,Gemini,exchange,fiat-gateway;gemini
+0xd273bd546b11bd60214a2f9d71f22a088aafe31b,Bithumb 11,exchange,bithumb
+0xd2c82f2e5fa236e114a81173e375a73664610998,CoinList 3,exchange,coinlist
+0xd3273eba07248020bf98a8b560ec1576a612102f,ShapeShift 5,exchange,shapeshift
+0xd381347ee757f53ae4b3b6822daec3e2a14b2005,Coinsquare 21,exchange,coinsquare
+0xd3a2f775e973c1671f2047e620448b8662dcd3ca,Huobi: Old Address 23,exchange,huobi;old-contract
+0xd3b5b60020504bc3489d6949d545893982ba3011,Arbitrum One: L1 DAI Gateway,bridge,arbitrum-one;bridge;layer-2;nitro
+0xd40cc2a93c84bf220b25b5b9b2dc49136f775a3c,Innovaminex: Cold Wallet,exchange,cold-wallet
+0xd4b88df4d29f5cedd6857912842cff3b20c8cfa3,Tornado.Cash: 100 DAI,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xd4bddf5e3d0435d7a6214a0b949c7bb58621f37c,Coinhako,exchange,coinhako
+0xd54f502e184b6b739d7d27a6410a67dc462d69c8,dYdX: L2 Perpetual Smart Contract,bridge,bridge;dydx;layer-2
+0xd551234ae421e3bcba99a0da6d736074f22192ff,Binance 2,exchange,binance
+0xd5b2c371808018ee131ad387877c4d58e08e7a06,Coinsquare 22,exchange,coinsquare
+0xd6216fc19db775df9774a6e33526131da7d19a2c,KuCoin 6,exchange,kucoin
+0xd628f7c481c7dd87f674870bec5d7a311fb1d9a2,Genesis Trading: OTC Desk,exchange,otc
+0xd688aea8f7d450909ade10c47faa95707b0682d9,Coinbase 7,exchange,coinbase
+0xd691f27f38b395864ea86cfc7253969b409c362d,"Tornado.Cash: 10,000 USDC",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xd69b0089d9ca950640f5dc9931a41a5965f00303,Gemini 7,exchange,fiat-gateway;gemini
+0xd6e0f7da4480b3ad7a2c8b31bc5a19325355ca15,Korbit 5,exchange,korbit
+0xd779967f8b511c5edf39115341b310022900efed,Multichain: Huobi Bridge,bridge,bridge;multichain
+0xd82ed8786d7c69dc7e052f7a542ab047971e73d2,Tornado.Cash: Poseidon 3,mixer,tornado-cash
+0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b,,ofac,blocked;ofac-sanctions-lists
+0xd88b55467f58af508dbfdc597e8ebd2ad2de49b3,Binance 21,exchange,binance
+0xd89350284c7732163765b23338f2ff27449e0bf5,KuCoin 13,exchange,kucoin
+0xd8a83b72377476d0a66683cde20a8aad0b628713,Huobi 19,exchange,huobi
+0xd8b19613723215ef8cc80fc35a1428f8e8826940,Rubic Exchange,bridge,bridge;dex
+0xd8cb7339b5e9fc1c4477b4c900110d74b72b4830,Typhoon.Cash: 100 ETH,mixer,typhoon-cash
+0xd90e2f925da726b50c4ed8d0fb90ad053324f31b,Tornado.Cash: Router,mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xd92023e9d9911199a6711321d1277285e6d4e2db,Arbitrum One: Wrapped Ether Gateway,bridge,arbitrum-one;bridge;layer-2;nitro
+0xd924bdd6fa7fd3d0eb1337853a814a4263dcbfe8,Rhino.fi: OTC,exchange,otc;rhino-fi
+0xd94c9ff168dc6aebf9b6cc86deff54f3fb0afc33,Yunbi 1,exchange,yunbi
+0xd96f2b1c14db8458374d9aca76e26c3d18364307,"Tornado.Cash: 1,000 USDC",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xd9d93951896b4ef97d251334ef2a0e39f6f6d7d7,Binance 35,exchange,binance
+0xda1e5d4cc9873963f788562354b55a772253b92f,ShapeShift: Bitfinex Deposit,exchange,shapeshift
+0xda9dfa130df4de4673b89022ee50ff26f6ea73cf,Kraken 13,exchange,kraken
+0xdac7bb7ce4ff441a235f08408e632fa1d799a147,Avalanche: Avalanche-Ethereum Bridge,bridge,avalanche;bridge
+0xdb0e89a9b003a28a4055ef772e345e8089987bfd,Huobi: Deposit Funder 3,exchange,huobi
+0xdb2cad4f306b47c9b35541988c7656f1bb092e15,Liquid 3,exchange,fiat-gateway;liquid
+0xdc1664458d2f0b6090bea60a8793a4e66c2f1c00,OMG Network: Boba Gateway,bridge,bridge;layer-2
+0xdc1882f350b42ac9a23508996254b1915c78b204,Allbit 1,exchange,allbit;dex
+0xdc4c0fda463435d19962e8dd465d5eba86fd02ec,Crypto.com: MCO Wallet,exchange,crypto-com
+0xdc76cd25977e0a5ae17155770273ad58648900d3,Huobi 6,exchange,huobi
+0xdcd0272462140d0a3ced6c4bf970c7641f08cd2c,Bitfinex 4,exchange,bitfinex
+0xdd4c48c0b24039969fc16d1cdf626eab821d3384,Gitcoin Grants: Tornado.cash,ofac,gitcoin-grants;ofac-sanctions-lists;tornado-cash
+0xdd9c649edb7ff80c6c9d238344260184a4f94b88,MaskEX 17,exchange,maskex
+0xdda508f9f3c1b4ca39c8794df3a080298ebe9c55,Crypto.com: MultiSig 4,exchange,crypto-com
+0xddfabcdc4d8ffc6d5beaf154f18b778f892a0740,Coinbase 3,exchange,coinbase;fiat-gateway
+0xdf4b6fb700c428476bd3c02e6fa83e110741145b,Liquid 2,exchange,liquid
+0xdf95de30cdff4381b69f9e4fa8dddce31a0128df,Huobi: Old Address 6,exchange,huobi;old-contract
+0xdfd5293d8e347dfe59e90efd55b2956a1343963d,Binance 16,exchange,binance
+0xdfe0ec39291e3b60aca122908f86809c9ee64e90,Across Protocol: UMA Bridge Pool,bridge,across-protocol;bridge
+0xe0d513cf39b52a09aefcef25e91dda3a2636329a,Huobi: Deposit,exchange,huobi
+0xe0f0cfde7ee664943906f17f7f14342e76a5cec7,Binance 12,exchange,binance
+0xe17ee7b3c676701c66b395a35f0df4c2276a344e,DigiFinex,exchange,digifinex;otc
+0xe2e3441004e7d377a2d97142e75d465e0dd36af9,Hashflow: Bridge,bridge,bridge
+0xe3314bbf3334228b257779e28228cfb86fa4261b,Huobi: Old Address 20,exchange,huobi;old-contract
+0xe34b087bf3c99e664316a15b01e5295eb3512760,Zapper.Fi: Ethereum to Polygon Bridge,bridge,bridge;zapper-fi
+0xe4b679400f0f267212d5d812b95f58c83243ee71,Ren: BTC Gateway,bridge,bridge
+0xe4cf417081a0ab3f964b44d904bc2b534351a9a7,Multichain: Oasis Network Bridge,bridge,bridge;multichain
+0xe4e2121b479017955be0b175305b35f312330bae,Arbitrum Nova: L1 WETH Gateway,bridge,arbitrum;arbitrum-nova;bridge;nitro
+0xe5896783a2f463446e1f624e64aa6836be4c6f58,Arbitrum: Challenge Manager,bridge,arbitrum;arbitrum-one;bridge;nitro
+0xe59cd29be3be4461d79c0881d238cbe87d64595a,Kucoin 7,exchange,kucoin
+0xe5d7ccc5fc3b3216c4dff3a59442f1d83038468c,Korbit 6,exchange,korbit
+0xe78388b4ce79068e89bf8aa7f218ef6b9ab0e9d0,Avalanche: Old Bridge,bridge,avalanche;bridge
+0xe79eef9b9388a4ff70ed7ec5bccd5b928ebb8bd1,BitMart,exchange,bitmart
+0xe7aa314c77f4233c18c6cc84384a9247c0cf367b,OFAC SDN: 0xe7a...67b,ofac,blocked;ofac-sanctions-lists
+0xe83a48cae4d7120e8ba1c2e0409568ffba532e87,Korbit 7,exchange,korbit
+0xe853c56864a2ebe4576a807d26fdc4a0ada51919,Kraken 3,exchange,kraken
+0xe8a0e282e6a3e8023465accd47fae39dd5db010b,Kryptono 1,exchange,kryptono
+0xe8ed915e208b28c617d20f3f8ca8e11455933adf,ShapeShift: Poloniex Deposit,exchange,shapeshift
+0xe9172daf64b05b26eb18f07ac8d6d723acb48f99,OKX 19,exchange,okx
+0xe92d1a43df510f82c66382592a047d288f85226f,Bitfinex 19,exchange,bitfinex;cold-wallet
+0xe9319eba87af7c2fc1f55ccde9d10ea8efbd592d,ShapeShift: Bittrex Deposit,exchange,shapeshift
+0xe93381fb4c4f14bda253907b18fad305d799241a,Huobi 10,exchange,huobi
+0xe94b04a0fed112f3664e45adb2b8915693dd5ff3,Bittrex 2,exchange,bittrex
+0xe95fd76cf16008c12ff3b3a937cb16cd9cc20284,Multichain: Router V3,bridge,bridge;multichain
+0xe9b1a2164368c00fc93e0e749d9b3cafa1bc6ee2,Bitsler.com: ETH,exchange,gambling;hot-wallet
+0xe9f7ecae3a53d2a67105292894676b00d1fab785,Kraken: Hot Wallet,exchange,kraken
+0xea0cfef143182d7b9208fbfeda9d172c2aced972,Huobi: Old Address 10,exchange,huobi;old-contract
+0xead6be34ce315940264519f250d8160f369fa5cd,Poloniex: ZRX,exchange,poloniex
+0xeae57ce9cc1984f202e15e038b964bb8bdf7229a,Sollet: Solana Bridge,bridge,bridge
+0xeb2629a2734e272bcc07bda959863f316f4bd4cf,Coinbase 6,exchange,coinbase;fiat-gateway
+0xeb6d43fe241fb2320b5a3c9be9cdfd4dd8226451,Huobi: Old Address 3,exchange,huobi;old-contract
+0xec293b9c56f06c8f71392269313d7e2da681d9ac,Hoo.com 4,exchange,hoo-com
+0xec30d02f10353f8efc9601371f56e808751f396f,KuCoin 11,exchange,kucoin
+0xec3cc6cf0252565b56fc7ac396017df5b9b78a31,Loopring: Exchange v2 Fast Withdrawal,bridge,bridge;layer-2;loopring
+0xec4486a90371c9b66f499ff3936f29f0d5af8b7e,Multichain: Moonbeam Bridge,bridge,bridge;multichain
+0xecad1ab3464eccc7536af6afee414df873495616,BoringDAO: Bridge,bridge,bridge
+0xecd8b3877d8e7cd0739de18a5b545bc0b3538566,Huobi: Old Address 33,exchange,huobi;old-contract
+0xed48dc0628789c2956b1e41726d062a86ec45bff,Bithumb 9,exchange,bithumb
+0xedbb72e6b3cf66a792bff7faac5ea769fe810517,Liquid 1,exchange,fiat-gateway;liquid
+0xeea81c4416d71cef071224611359f6f99a4c4294,BitMEX 1,exchange,bitmex
+0xeec0fb4913119567cdfc0c5fc2bf8f9f9b226c2d,Phala Network: Phala Chain Bridge,bridge,bridge
+0xeec606a66edb6f497662ea31b5eb1610da87ab5f,Huobi 16,exchange,huobi
+0xeed16856d551569d134530ee3967ec79995e2051,ShapeShift 7,exchange,shapeshift
+0xeee28d484628d41a82d01e21d12e2e78d69920da,Huobi 4,exchange,huobi
+0xef54f559b5e3b55b783c7bc59850f83514b6149c,Huobi: Old Address 34,exchange,huobi;old-contract
+0xefe6a4e64dbccfe4c4f5f62e6d1fef00b9637171,"Typhoon.Cash: Reward Pool 500,000 cDAI",mixer,typhoon-cash
+0xf0458aaaf6d49192d3b4711960635d5fa2114e71,Huobi: Deposit Funder 4,exchange,huobi
+0xf056f435ba0cc4fcd2f1b17e3766549ffc404b94,Huobi 23,exchange,huobi
+0xf0bc8fddb1f358cef470d63f96ae65b1d7914953,Korbit 8,exchange,korbit
+0xf16e9b0d03470827a95cdfd0cb8a8a3b46969b91,KuCoin 9,exchange,kucoin
+0xf1c1413096ff2278c3df198a28f8d54e0369cf3a,Celo: ETH Helper,bridge,bridge
+0xf2d4766ad705e3a5c9ba5b0436b473085f82f82f,Coinhako: Warm Wallet,exchange,coinhako
+0xf301d525da003e874df574bcdd309a6bf0535bb6,Voltage Finance: ERC-20 Tokens Bridge,bridge,bridge
+0xf4b00c937b4ec4bb5ac051c3c719036c668a31ec,Secret Network: Bridge,bridge,bridge
+0xf59869753f41db720127ceb8dbb8afaf89030de4,OKX 15,exchange,okx
+0xf5c9f957705bea56a7e806943f98f7777b995826,Sorare: L2 Bridge,bridge,bridge;layer-2;sorare
+0xf5e5a97b2974786a1d7dcb716d2026a586c158b2,"Typhoon.Cash: 5,000,000 cDAI",mixer,typhoon-cash
+0xf6080d9fbeebcd44d89affbfd42f098cbff92816,StarkNet: StarkGate USDC Bridge,bridge,bridge;starknet
+0xf60dd140cff0706bae9cd734ac3ae76ad9ebc32a,"Tornado.Cash: 10,000 DAI",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xf66852bc122fd40bfecc63cd48217e88bda12109,Huobi 37,exchange,huobi
+0xf67721a2d8f736e75a49fdd7fad2e31d8676542a,"Tornado.Cash: 10,000 USDT",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xf687e1481d85f8b9f4d1f4d4c15348cef8e5a762,Relay Chain: Bridge,bridge,bridge
+0xf775a9a0ad44807bc15936df0ee68902af1a0eee,Huobi: Old Address 16,exchange,huobi;old-contract
+0xf78765bd14b4e8527d9e4e5c5a5c11a44ad12f47,Biconomy: Hyphen Bridge,bridge,bridge
+0xf7a8af16acb302351d7ea26ffc380575b741724c,Huobi: Old Address 30,exchange,huobi;old-contract
+0xf7b31119c2682c88d88d455dbb9d5932c65cf1be,,ofac,ofac-sanctions-lists
+0xf86fd6735f88d5b6aa709b357ad5be22cedf1a05,Layer2Finance: Rollup Chain,bridge,bridge;layer-2
+0xf92cd566ea4864356c5491c177a430c222d7e678,Wormhole: Solana Bridge,bridge,bridge
+0xf977814e90da44bfa03b6295a0616a897441acec,Binance 8,exchange,binance
+0xf9c91937737ccafe9bbb662b1917b54f9606ca13,Coinsquare 24,exchange,coinsquare
+0xf9fb1c508ff49f78b60d3a96dea99fa5d7f3a8a6,Harmony: ETH Bridge,bridge,bridge
+0xfa4b5be3f2f84f56703c42eb22142744e95a2c58,Huobi 11,exchange,huobi
+0xfa4c1f3f7d5dd7c12a9adb82cd7dda542e3d59ef,Tornado.Cash: Gas Compensation Vault,mixer,tornado-cash
+0xfa52274dd61e1643d2205169732f29114bc240b3,Kraken 5,exchange,kraken
+0xfac596facd1901458c1c6347397a6e5d0769736c,Coinsquare 25,exchange,coinsquare
+0xfb65377800a7282cf81baf0f335fbc6f8ff36776,MaskEX 18,exchange,maskex
+0xfb8131c260749c7835a08ccbdb64728de432858e,BitMEX 2,exchange,bitmex
+0xfb90501083a3b6af766c8da35d3dde01eb0d2a68,Paribu 3,exchange,paribu
+0xfb9f7f41319157ac5c5dccae308a63a4337ad5d9,Bity.com,exchange,fiat-gateway
+0xfbb1b73c4f0bda4f67dca266ce6ef42f520fbb98,Bittrex,exchange,bittrex
+0xfbf2173154f7625713be22e0504404ebfe021eae,Poloniex: STORJ,exchange,poloniex
+0xfc7cc7c7e7985316d23104b9689c511134f59bc8,Multichain: Astar Bridge,bridge,bridge;multichain
+0xfca70e67b3f93f679992cd36323eeb5a5370c8e4,Bitstamp: Old Address 1,exchange,bitstamp
+0xfcca987cb6a5f67002e10e16e769d87fc48a1027,Typhoon.Cash: Reward Pool 100 ETH,mixer,typhoon-cash
+0xfd53b1b4af84d59b20bf2c20ca89a6beeaa2c628,Harmony: BUSD Bridge,bridge,bridge
+0xfd54078badd5653571726c3370afb127351a6f26,Huobi: Deposit Funder,exchange,huobi
+0xfd8610d20aa15b7b2e3be39b396a1bc3516c7144,"Tornado.Cash: 1,000 DAI",mixer;ofac,ofac-sanctions-lists;tornado-cash
+0xfdb16996831753d5331ff813c29a93c76834a0ad,Huobi 3,exchange,huobi
+0xfdeda15e2922c5ed41fc1fdf36da2fb2623666b3,HitBTC: Deposit Funder,exchange,hitbtc
+0xfe4546fefe124f30788c4cc1bb9aa6907a7987f9,CelsiusX 4,exchange,celsius-network;defi
+0xfe601de9d4295274b9904d5a9ad7069f23ee2b32,Harmony: LINK Bridge,bridge,bridge
+0xfe9e8709d3215310075d67e3ed32a380ccf451c8,Binance 5,exchange,binance
+0xfec8a60023265364d066a1212fde3930f6ae8da7,,ofac,ofac-sanctions-lists
+0xff293155bf9cf2e9280aa57f11387d0b35ae5b69,"Typhoon.Cash: Reward Pool 50,000 cUSDT",mixer,typhoon-cash
+0xff6b1cdfd2d3e37977d7938aa06b6d89d6675e27,Allbit 2,exchange,allbit;dex
+0xffbac21a641dcfe4552920138d90f3638b3c9fba,Tornado.Cash: Governance Impl,mixer,tornado-cash
+0xffec0067f5a79cff07527f63d83dd5462ccf8ba4,Nexo 2,exchange,loans;nexo
