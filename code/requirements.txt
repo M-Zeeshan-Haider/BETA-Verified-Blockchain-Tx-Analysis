@@ -1,0 +1,7 @@
+# Versions used for the reported runs (Python 3.13, Ubuntu 24.04, 4-core x86-64 CPU)
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+xgboost==3.4.1
+matplotlib==3.11.2
+pyarrow==26.0.1        # real-data experiments only (reads the public Ethereum traces)
