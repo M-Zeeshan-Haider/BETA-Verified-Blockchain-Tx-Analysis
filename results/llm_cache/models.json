@@ -1,0 +1,22 @@
+{
+ "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901": {
+  "model": "gpt-oss:20b",
+  "parameter_size": "20.9B",
+  "quantization_level": "MXFP4"
+ },
+ "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41": {
+  "model": "qwen3:8b",
+  "parameter_size": "8.2B",
+  "quantization_level": "Q4_K_M"
+ },
+ "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7": {
+  "model": "gemma3:4b",
+  "parameter_size": "3.9B",
+  "quantization_level": "Q4_K_M"
+ },
+ "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72": {
+  "model": "llama3.2:3b",
+  "parameter_size": "3.2B",
+  "quantization_level": "Q4_K_M"
+ }
+}
