@@ -31,7 +31,7 @@ results/          result files (*.pkl) of the runs reported in the paper;
                   (parameter count and quantization of each model, by weight digest)
 ```
 
-## Reproducing the paper
+## Reproducing the results
 
 Python 3.10 or later with the packages in `code/requirements.txt` (the reported runs used Python 3.13,
 numpy 2.5, scipy 1.18, scikit-learn 1.10, xgboost 3.4, matplotlib 3.11 and pyarrow 26 on Ubuntu 24.04), and a
