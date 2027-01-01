@@ -1,5 +1,4 @@
-# BETA — revised manuscript for IEEE Transactions on Dependable and Secure Computing
-
+# BETA
 This package holds the revised manuscript, the complete code that produces every number, table and
 figure in it, and the result files of the runs reported in the paper. This is version 11; it adds a test
 against address labels made by Etherscan's analysts (R8), the authors, short captions and a language check
